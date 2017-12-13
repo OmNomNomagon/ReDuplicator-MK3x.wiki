@@ -22,3 +22,6 @@ Things you will need.
 - 10x M5 16mm Button head screws
 - 2x M5 30mm Button Head screw (low profile)
 - 20x M3 Heat-sert Brass http://au.element14.com/tr-fastenings/m3-uhbrhesf/brass-insert-unheaded-m3/dp/2474921 
+
+
+![Fasteners required](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/2%20Bottom%20Frame/Fasteners.jpg?raw=true)
