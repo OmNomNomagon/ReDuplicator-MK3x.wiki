@@ -19,9 +19,13 @@ Things you will need.
 - 4x LM8UU Bearings. These replace the stock Z bearings. It is also worthwhile purchasing some of the longer LM8LUU bearing to replace the X and Y axises if you are coming from a pre 2.1 wanhao. These misumi ones are much higher quality than the originals. LMU8, LMUW8.
 
 - 70x M5 12mm Button head screws
-- 10x M5 16mm Button head screws
-- 2x M5 30mm Button Head screw (low profile)
-- 20x M3 Heat-sert Brass http://au.element14.com/tr-fastenings/m3-uhbrhesf/brass-insert-unheaded-m3/dp/2474921 
 
+- 10x M5 16mm Button head screws
+
+- 2x M5 30mm Button Head screw (low profile)
+
+- 20x M3 Heat-sert Brass http://au.element14.com/tr-fastenings/m3-uhbrhesf/brass-insert-unheaded-m3/dp/2474921. These are set into parts using a hot soldering iron and are great for making strong functional parts without having to worry about screw threads stripping over time. 
+
+- 
 
 ![Fasteners required](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/2%20Bottom%20Frame/Fasteners.jpg?raw=true)
