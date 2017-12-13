@@ -14,3 +14,5 @@ The Wanhao i3 is a fabulous printer, but as a new generations of printers has ar
 - Noticeably better print quality due to a combination of everything above. I am able to print faster with better quality.
 
 ![noooice](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/main.jpg) 
+
+![Oh hai](![noooice](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/DSC03641.jpg)
