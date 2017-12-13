@@ -7,10 +7,10 @@ Things you will need.
 - A Wanhao i3 Duh! (these parts will also allow you to upgrade most other prusa style printers, just adjust the lengths of your printer compared to the Wanhao’s smooth rods (X=320mm Z=320mm Y=380mm)
 
 - Various 3030 T-slot Aluminium Extrusions
-*  - 2x 380MM - Tower X - HFSLB6-3030-380
-*  - 2x 355MM - Tower Z - HFSLB6-3030-355
-*  - 2x 350MM - Base Y - HFSLB6-3030-350
-*  - 2x 258MM - Base X - HFSLB6-3030-258
+   - 2x 380MM - Tower X - HFSLB6-3030-380
+   - 2x 355MM - Tower Z - HFSLB6-3030-355
+   - 2x 350MM - Base Y - HFSLB6-3030-350
+   - 2x 258MM - Base X - HFSLB6-3030-258
 
 - 14x Corner Brackets 30x30x25 - Importantly these should be reversible and only be tabbed on one side! We are stacking two extrusions perpendicular on top of eachother. If they are tabbed on both sides they will NOT fit. HBLFSNB6
 
