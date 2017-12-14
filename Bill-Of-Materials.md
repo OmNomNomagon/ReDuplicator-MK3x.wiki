@@ -45,3 +45,21 @@ Things you will need.
 - some fasteners are carried accross fron the wanhao. this includes the hotend screws, and the m4 x-carriage screws.
 
 ![Fasteners required](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/2%20Bottom%20Frame/Fasteners.jpg?raw=true)
+
+
+
+
+
+### Summarised Misumi Parts
+
+HFSLB6-3030-355	2
+HFSLB6-3030-380	2
+HFSLB6-3030-350	2
+HFSLB6-3030-258	2
+HPTLS6		8
+HBLFSNB6	14
+LMU8		4
+
+Notes:
+Substitute with HFSL6-3030 if you would like non anodized silver
+HFS-3030 (Standard) or any other type of 3030 can be substituted instead.
