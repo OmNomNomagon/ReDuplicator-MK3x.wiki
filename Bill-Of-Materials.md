@@ -22,10 +22,26 @@ Things you will need.
 
 - 10x M5 16mm Button head screws
 
-- 2x M5 30mm Button Head screw (low profile)
+- 1x M5 20mm Button Head screw (low profile)
+
+- 1x M5 30-35mm screw
 
 - 20x M3 Heat-sert Brass http://au.element14.com/tr-fastenings/m3-uhbrhesf/brass-insert-unheaded-m3/dp/2474921. These are set into parts using a hot soldering iron and are great for making strong functional parts without having to worry about screw threads stripping over time. 
 
-- 
+- 6x 4-8mm M3 Button head
+
+- 6x 12mm M3 Button head
+
+- 6x 16mm M3 Button head
+
+- 3x 30mm M3 screw
+
+- 4x 6-8mm M3 countersunk
+
+- 8x 6-12mm countersunk (for leadscrew nuts) you also may want to secure these with nylocks m3 x8
+
+- 2x M4 Nylock nut
+
+- some fasteners are carried accross fron the wanhao. this includes the hotend screws, and the m4 x-carriage screws.
 
 ![Fasteners required](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/2%20Bottom%20Frame/Fasteners.jpg?raw=true)
