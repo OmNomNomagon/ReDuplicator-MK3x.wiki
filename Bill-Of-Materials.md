@@ -52,13 +52,13 @@ Things you will need.
 
 ### Summarised Misumi Parts
 
-HFSLB6-3030-355	2
-HFSLB6-3030-380	2
-HFSLB6-3030-350	2
-HFSLB6-3030-258	2
-HPTLS6		8
-HBLFSNB6	14
-LMU8		4
+- HFSLB6-3030-355	2
+- HFSLB6-3030-380	2
+- HFSLB6-3030-350	2
+- HFSLB6-3030-258	2
+- HPTLS6		8
+- HBLFSNB6	14
+- LMU8		4
 
 Notes:
 Substitute with HFSL6-3030 if you would like non anodized silver
