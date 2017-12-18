@@ -29,3 +29,8 @@ The Wanhao i3 is a fabulous printer, but as a new generations of printers has ar
 - [8. YAxis](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/8.--YAxis)
 - [9. Cabling](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.-Cabling)
 - [9.1. Future Developments](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.1.-Future-Developments)
+
+** Thanks and Acknowledgements
+- [Prusa Research MK2s](https://github.com/prusa3d/Original-Prusa-i3) 
+- [Datvr's Prusa MK2S-x](https://www.thingiverse.com/thing:1692666)
+- [Thorped's excellent Wanhao Fan Duct ](https://www.thingiverse.com/thing:1246425)
