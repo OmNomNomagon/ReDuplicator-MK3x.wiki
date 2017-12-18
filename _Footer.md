@@ -1,1 +1,1 @@
-- [Next: 1. Bill Of Materials](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/1.--Bill-Of-Materials)
+- [Thingiverse](https://www.thingiverse.com/thing:2686588)
