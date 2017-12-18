@@ -28,7 +28,7 @@ The Wanhao i3 is a fabulous printer, but as a new generations of printers has ar
 - [7. Complete the ZTower](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/7.-Complete--the-ZTower)
 - [8. YAxis](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/8.--YAxis)
 - [9. Cabling](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.-Cabling)
-- [9.1. Future Developments](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.1.-Future-Developments)
+- [9.1. Recommendations & Future Dev](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.1.-Recommendations-&-Future-Dev)
 
 ## Thanks and Acknowledgements
 - [Prusa Research MK2s](https://github.com/prusa3d/Original-Prusa-i3) 
