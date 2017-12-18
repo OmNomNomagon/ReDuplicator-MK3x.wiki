@@ -4,7 +4,7 @@ This project is a complete overhaul of the original Wanhao i3 with a few main ob
 - Allow for future proofing and commonality of parts by basing all printed parts on the current Prusa MK2s files. 
 - Reduce the weight of the X and Y carriages where possible to improve print speed and quality.
 
-The Wanhao i3 is a fabulous printer, but lately, new generations of printers have begun pushing boundaries. It has become apparent that the wanhao has a few deficiencies in comparison. Definiciencies which we will address in this project. The key improvements of this upgrade include:
+The Wanhao i3 is a fabulous printer, but lately, new generations of printers have begun pushing the boundary. It has become apparent that the wanhao has a few deficiencies in comparison. Deficiencies which we will address in this project. The key improvements of this upgrade include:
 - Much better rigidity through 3030 extrusions and metal brackets. Even with my or Azza’s z braces the printer was still susceptible to slight wobble, especially under twisting forces (pull left tower and push right tower). When moving the printer it would require constant releveling due these small movements. Now i can barely get any movement using full strength. 
 - Comfortably increase Z height to ~200+mm
 - Reduce noise. By not screwing the motors directly onto the metal frame, motor vibrations and noise is reduced significantly. 
