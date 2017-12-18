@@ -1,1 +1,1 @@
-- [Thingiverse](https://www.thingiverse.com/thing:2686588)
+[Thingiverse](https://www.thingiverse.com/thing:2686588)
