@@ -41,7 +41,7 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
 - [Cyul's spool holder](https://www.thingiverse.com/thing:1635585)
 
 
-**Changelog
+## Changelog
 1.0 - Initial Release
 
 1.1 - Updated idler files with multiple z endstop mount points for upcoming Titan Aero upgrade. Sturdier cable cover box. Added 1Meter GT2 belt to BOM as the stock belt may not be long enough (can anyone confirm?)
