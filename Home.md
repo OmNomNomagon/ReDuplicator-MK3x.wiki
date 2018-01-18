@@ -16,7 +16,9 @@ The Wanhao i3 is a fabulous printer, but lately, new generations of printers hav
 ![noooice](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/main.jpg) 
 
 ![Oh hai](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/side.jpg)
-Sample of improved print quality 70mms 0.24mm layer height (titan aero)
+
+Sample of improved print quality. 0.24mm layer height @ 70mm/s (titan aero).
+
 ![boatyMcboat](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/boaty1.JPG)
 
 
