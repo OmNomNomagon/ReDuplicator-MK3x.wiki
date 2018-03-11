@@ -57,7 +57,7 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
 
 1.04 - **X Gantry Idler 9MM V2** was missing the heat-sert insert holes to mount the cable box. Updated and fixed with **X Gantry Idler 9MM V3**. If you have already printed V2, you can keep the part and manually drill 2x 4mm holes spaced 9mm wide and 6mm deep.
 
-1.1 - Major Prusa MK3 Update. This updates an update of many of the original MK2s based parts to MK3 Based parts. This includes;
+1.1 - 11/03/2018 Major Prusa MK3 Update. This updates an update of many of the original MK2s based parts to MK3 Based parts. This includes;
 
   - MK3 Based Part Cooling shroud and mount. It performs much better than the original Thorped based one. flawless @60 degree overhang with some sagging @70 degree overhang. The original would show artefacts [@60 degrees.](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/9%20Titan/overhang.jpg). Almost comparable to the [Dii Cooler.](https://www.reddit.com/r/3Dprinting/comments/7kexdv/a_nearly_comprehensive_study_of_cooling_fans_and/) 
 
