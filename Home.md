@@ -14,6 +14,7 @@ The Wanhao i3 is a fabulous printer, but new generations of printers have begun 
 - Modular hotend, This design allows for the hotend to be replaced easily replaced without disassembling the printer. I have created a Titan Aero mount as an alternative to the original MK10 with a E3DV6 mount incoming.
 - Sturdier 4 bearing Prusa style X-gantry. Not sure if it was specific to my printer or a common Wanhao problem, but my X gantry always had a lot of wobble which may have been a source of printing artifacts.  
 - Noticeably better print quality due to a combination of everything above. I am able to print faster with better quality.
+- All Wanhao i3 variants and rebrands are compatible, however the plus will require additional work to create an enclosure for the electronics. This project can also be built from scratch, or salvaged from other printers as long as measurements are altered accordingly. 
 
 ![Oh hai](https://github.com/OmNomNomagon/ReDuplicator-MK3x/blob/master/Pics/1%20Glamor%20Shots/PrintDemo.webp?raw=true)
 Sample Print @100mm/s on the titan aero extruder.
