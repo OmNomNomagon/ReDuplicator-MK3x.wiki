@@ -1,21 +1,22 @@
 This project is a complete overhaul of the original Wanhao i3 with a few main objectives:
 - Keep the core components of the printer while upgrading its structure.  
 - Create maximum rigidity through a sturdy 3030 Aluminium extrusion frame. 
-- Allow for future proofing and commonality of parts by basing all printed parts on the current Prusa MK2s files. 
+- Allow for future proofing and commonality of parts by basing all printed parts on the current Original Prusa MK3 files. 
 - Reduce the weight of the X and Y carriages where possible to improve print speed and quality.
 
-![Oh hai](https://github.com/OmNomNomagon/ReDuplicator-MK3x/blob/master/Pics/1%20Glamor%20Shots/PrintDemo.webp?raw=true)
+![noooice](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/main.jpg) 
 
-The Wanhao i3 is a fabulous printer, but lately, new generations of printers have begun pushing the boundaries. In comparison it has become apparent that the Wanhao has a few deficiencies. Deficiencies which we will address in this project. The key improvements of this upgrade include:
-- Much better rigidity through 3030 extrusions and metal brackets. Even with my or Azza’s z braces the printer was still susceptible to slight wobble, especially under twisting forces (pull left tower and push right tower). When moving the printer it would require constant releveling due these small movements. Now i can barely get any movement using full strength. 
-- Comfortably increase Z height to ~200+mm
+The Wanhao i3 is a fabulous printer, but new generations of printers have begun pushing the boundaries. It has become apparent that in comparison, the Wanhao has a few deficiencies. Deficiencies which we will address in this project. The key improvements of this upgrade include:
+- Much better rigidity through 3030 extrusions and metal brackets. Even with my or Azza’s excellent z braces the printer was still susceptible to slight wobble, especially under twisting forces (pull left tower and push right tower). When moving the printer it would require constant releveling due these small movements. Now i can barely get any movement using my full strength. 
+- Comfortably increase Z height to ~200mm
 - Reduce noise. By not screwing the motors directly onto the metal frame, motor vibrations and noise is reduced significantly. 
-- Move towards more standard Prusa files, but with added strength improvements.
-- Modular hotend, This design allows for the hotend to be replaced easily by removing 4 few screws. I will be creating a Titan Aero mount and possibly a E3DV6 mount.
-- Sturdier 4 bearing Prusa style X-gantry. Not sure if it was specific to my printer or a wanhao wide problem, but my X gantry always had a lot of wobble which may have been a source of printing artefacts.  
+- Move towards more standard Prusa files for future upgradability, but with added strength improvements.
+- Modular hotend, This design allows for the hotend to be replaced easily replaced without disassembling the printer. I have created a Titan Aero mount as an alternative to the original MK10 with a E3DV6 mount incoming.
+- Sturdier 4 bearing Prusa style X-gantry. Not sure if it was specific to my printer or a common Wanhao problem, but my X gantry always had a lot of wobble which may have been a source of printing artifacts.  
 - Noticeably better print quality due to a combination of everything above. I am able to print faster with better quality.
 
-![noooice](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/main.jpg) 
+![Oh hai](https://github.com/OmNomNomagon/ReDuplicator-MK3x/blob/master/Pics/1%20Glamor%20Shots/PrintDemo.webp?raw=true)
+Sample Print @100mm/s on the titan aero extruder.
 
 ![Oh hai](https://raw.githubusercontent.com/OmNomNomagon/ReDuplicator-MK2sx/master/Pics/1%20Glamor%20Shots/side.jpg)
 
