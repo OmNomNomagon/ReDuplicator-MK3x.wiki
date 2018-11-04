@@ -97,7 +97,7 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
   
 1.1.1 - Endstop Part For sensorless homing with TMC2130 Drivers.
 
-1.2 - Multiple improvements based on Prusa MK3 R3 release. This includes:
+1.2 - 05/11/2018 - Multiple improvements based on Prusa MK3 R3 release. This includes:
 
   - Prusa MK3 R3 based part cooling shroud. This gives a noticeable improvement over the original shroud. Also improved the clearance between the shroud and the nozzle.
 
