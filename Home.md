@@ -38,27 +38,7 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
 - [4. Begin The ZTower](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/4.-Begin-The-ZTower)
 - [5.1 Hotend MK10 Original](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/5.1-Hotend-MK10-Original)
 - [5.2 Hotend Titan Aero Upgrade](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/5.2-Hotend-Titan-Aero-Upgrade)
-- [6. XAxis Gantry](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/6.-XAxis-Gantry)
-- [7. Complete the ZTower](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/7.-Complete--the-ZTower)
-- [8. YAxis](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/8.--YAxis)
-- [9. Cabling](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.-Cabling)
-- [9.1. Recommendations & Future Dev](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/9.1.-Recommendations-&-Future-Dev)
-
-## Thanks and Acknowledgements
-- [Prusa Research MK2s](https://github.com/prusa3d/Original-Prusa-i3) 
-- [Datvr's Prusa MK2S-x](https://www.thingiverse.com/thing:1692666)
-- [Thorped's excellent Wanhao Fan Duct ](https://www.thingiverse.com/thing:1246425)
-- [Cyul's spool holder](https://www.thingiverse.com/thing:1635585)
-
-
-## Table Of Contents
-
-- [1. Bill Of Materials](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/1.--Bill-Of-Materials)
-- [2. Printing Parts & Pre Assembly](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/2.-Printing-Parts-&-Pre-Assembly)
-- [3. Base](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/3.-Base)
-- [4. Begin The ZTower](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/4.-Begin-The-ZTower)
-- [5.1 Hotend MK10 Original](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/5.1-Hotend-MK10-Original)
-- [5.2 Hotend Titan Aero Upgrade](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/5.2-Hotend-Titan-Aero-Upgrade)
+- [5.3 Hotend E3D Hemera Upgrade](https://github.com/OmNomNomagon/ReDuplicator-MK3x/wiki/5.3-Hotend-Hemera-upgrade)
 - [6. XAxis Gantry](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/6.-XAxis-Gantry)
 - [7. Complete the ZTower](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/7.-Complete--the-ZTower)
 - [8. YAxis](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/wiki/8.--YAxis)
@@ -105,4 +85,4 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
 
   - Strengthened Z Rod Securer parts. Some people had issues with these snapping in PLA but should no longer be an issue.
 
-
+1.3 - 17/02/2020 E3D Hemera mount. Updated fan duct to the most recent R4 release. Added an angle for increased rear fan duct clearance. This will filter down to the other hotend designs shortly.
