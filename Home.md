@@ -89,6 +89,10 @@ This project will be maintained both at [github](https://github.com/OmNomNomagon
 
 ![](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/10%20Hemera/HemeraMain.jpg?raw=true)
 
+Improved cable mounting system by clipping onto the X axis motor
+
+![](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/8%20Cables/CableMotor.jpg?raw=true)
+
 1.3.1 - 19/02/2020 - MK52 Removeable heatbed Mod - resized rods and extrusions to accommodate the prusa MK3 heatbed.
 
 ![](https://github.com/OmNomNomagon/ReDuplicator-MK2sx/blob/master/Pics/11%20MK52%20Expansion/Mk52Main.jpg?raw=true)
